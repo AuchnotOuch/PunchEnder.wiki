@@ -67,12 +67,12 @@
 
 ### Get all Projects search by ‘project_name’ or ‘owner_name’
 
-# Response returns results page which includes projects with project_name, or owner_name
+* Response returns results page which includes projects with project_name, or owner_name
 
-# Successful response returns project data which includes project_name, project_description, project_previewImg, project_owner, pledged_amount, pledged_percentage_goal, days_left_to_pledge, category, and project_location
+* Successful response returns project data which includes project_name, project_description, project_previewImg, project_owner, pledged_amount, pledged_percentage_goal, days_left_to_pledge, category, and project_location
 
 ### Get all Projects by filter:
 
-# User can filter searches with dropdown by project_startdate, project_enddate, pledged_amount, pledged_backers
+* User can filter searches with dropdown by project_startdate, project_enddate, pledged_amount, pledged_backers
 
-# Successful response returns project data which includes project_name, project_description, project_previewImg, project_owner, pledged_amount, pledged_percentage_goal, days_left_to_pledge, category, and project_location
+* Successful response returns project data which includes project_name, project_description, project_previewImg, project_owner, pledged_amount, pledged_percentage_goal, days_left_to_pledge, category, and project_location
