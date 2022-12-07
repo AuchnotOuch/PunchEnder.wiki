@@ -21,14 +21,14 @@
 
 ### Updating Projects
 
-* As a logged in user, I want to be able to edit my projects by clicking an Edit button associated with the project that appears:
+* As a logged in user, I want to be able to Update my projects by clicking an Edit button associated with the project that appears:
   * When I'm on the `/Projects/:id` or `/users/:id/Projects` pages:
     * I can click "Edit" to make changes to projects I have created.
       * So that I can fix any previous errors I made.
 
 ### Deleting Projects
 
-* As a logged in user, I want to be able to delete my projects by clicking a Delete button associated with the project that appears:
+* As a logged in user, I want to be able to Delete my projects by clicking a Delete button associated with the project that appears:
   * When I'm on the `/projects/:id` or `/users/:id/projects` pages:
     * I can click "Delete" to delete a project I have created.
       * So I can remove it if plans do not follow through
