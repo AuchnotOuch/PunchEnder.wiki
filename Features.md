@@ -11,7 +11,7 @@
 # Backing Projects
 * A user interested in a project can back a project by providing either a custom pledge or selecting one of the reward tiers with a set pledge amount.
 * As long as it is before the deadline of the project, a user can edit their pledge amount for a project they back.
-* As long as it is before the deadline of the project, a user can edit their pledge amount for a project they back.
+* As long as it is before the deadline of the project, a user can delete their pledge amount for a project they back.
 * A user can see all of the projects they have backed and the amount of their pledges. 
 # Rewards
 * The owner of a project can add different rewards at different pledge amounts for users who decide to back their projects.
