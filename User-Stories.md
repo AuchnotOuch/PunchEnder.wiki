@@ -62,3 +62,17 @@
     * When I'm on the `/pledges/:id/edit` page:
         * I can easily click a button that removes my pledge from a project.
             * So that I can drop my support for a project I lose confidence in or if I can no longer afford to give a pledge.
+
+## Search Bar / Results Page
+
+### Get all Projects search by ‘project_name’ or ‘owner_name’
+
+# Response returns results page which includes projects with project_name, or owner_name
+
+# Successful response returns project data which includes project_name, project_description, project_previewImg, project_owner, pledged_amount, pledged_percentage_goal, days_left_to_pledge, category, and project_location
+
+### Get all Projects by filter:
+
+# User can filter searches with dropdown by project_startdate, project_enddate, pledged_amount, pledged_backers
+
+# Successful response returns project data which includes project_name, project_description, project_previewImg, project_owner, pledged_amount, pledged_percentage_goal, days_left_to_pledge, category, and project_location
