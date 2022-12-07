@@ -1,7 +1,7 @@
 # User Authentication
 * A user can create an account with a username, email, and password. 
 * Users can demo the site by logging in as a demo user and test all features.
-* Existing users can log in and view account details, including projects they've created, projects they have backed and received rewards, and saved projects. 
+* Existing users can log in and view account details, including projects they've created, projects they have backed with respective rewards, and saved projects. 
 * Logged in users can edit and delete projects that they own, as well as edit or delete any current pledges they have for projects they are backing.
 # Projects
 * Upon landing on the site, anyone can see current projects that are live.
