@@ -76,3 +76,23 @@
 * User can filter searches with dropdown by project_startdate, project_enddate, pledged_amount, pledged_backers
 
 * Successful response returns project data which includes project_name, project_description, project_previewImg, project_owner, pledged_amount, pledged_percentage_goal, days_left_to_pledge, category, and project_location
+
+# Rewards
+## Create Rewards
+
+*When logged in as an Authorized owner of a project I want to be able to create rewards for my backers.
+    *When I’m on the /projects/:projectId page the owner has a link to create and submit a new reward.
+        *I can easily click a button to add a reward for my project.
+            *So that I can reward my backers
+
+## Viewing Rewards
+
+*As a logged in or logged out user who is not the Authorized owner of a project I want to be able to view all rewards for the project.
+    *When I’m on the /project/:projectId/rewards page the user can view all rewards for the project.
+        *I can easily click a button to view the individual rewards in detail.
+            *So I can determine if I want to back the project
+
+*As a logged in or logged out user who is not the Authorized owner of a project I want to be able to view a specific reward for the project.
+    *When I’m on the /project/:projectId/rewards/:rewardId page I can view detailed rewards for the project.
+        *So I can easily see what my potential rewards are.
+            *So I can determine if I want to back the project
