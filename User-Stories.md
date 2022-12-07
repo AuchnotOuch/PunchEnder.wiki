@@ -2,14 +2,14 @@
 
 ### Create Projects
 
-* When I am logged in, I want to be able to create new projects.
+* When I am logged in, I want to be able to Create new projects.
   * When I'm on the `/new-project` page:
     * I can fill out a form and submit a new project.
       * So I can share my ideas or products with the world.
 
 ### Viewing Projects
 
-* Whether I am logged in or not, I want to be able to view a selection of all available projects.
+* Whether I am logged in or not, I want to be able to Read (view) a selection of all available projects.
   * When I'm on the `/projects` page:
     * I can view the ten most recently posted projects.
       * So that I can explore the products that other people have created.
