@@ -1,1 +1,1 @@
-Welcome to the PunchEnder wiki!
+# Welcome to the PunchEnder wiki!
